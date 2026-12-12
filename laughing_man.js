@@ -10,7 +10,7 @@ firstSquare.style.top= "175px";
 firstSquare.addEventListener("click", ()=>{
     alert("OMG YOU CLCIKED ME");
 });
-
+firstSquare.addEventListener("mouseover", () => firstSquare.style.backgroundColor = getColor());
 // All other Squares
 for(let i=0; i<SQUARE_COUNT; i++){
     let square= document.createElement("img");
@@ -20,6 +20,8 @@ for(let i=0; i<SQUARE_COUNT; i++){
     square.style.left="225px";
     square.style.top="175px";
     box.appendChild(square);
+    square.addEventListener("mouseover", () => square.src = "orochimaru_50x50.jpg");
+square.addEventListener("mouseout", () => square.src = "laughing_man.jpg");
 }
 
 Array.from(box.children).forEach(
